@@ -59,7 +59,7 @@ The current release is **v0.1.0**. Download the universal macOS archive and its 
 
 ```bash
 VERSION=0.1.0
-BASE_URL="https://github.com/hauntedfail/Codex-Micro-Chroma/releases/download/v${VERSION}"
+BASE_URL="https://github.com/SIDECHANNEL1/Codex-Micro-Chroma/releases/download/v${VERSION}"
 ARCHIVE="codex-micro-chroma-v${VERSION}-macos-universal.tar.gz"
 
 curl -fLO "${BASE_URL}/${ARCHIVE}" &&

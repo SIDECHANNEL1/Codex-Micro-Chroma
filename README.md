@@ -7,7 +7,7 @@
 Turn your Work Louder Codex Micro's LED ring into an extension of what you're playing.
 Artwork sets the colour. Sound shapes the motion. Everything runs on your Mac.
 
-[![Release](https://img.shields.io/github/v/release/hauntedfail/Codex-Micro-Chroma?style=flat-square&color=f2a577)](https://github.com/hauntedfail/Codex-Micro-Chroma/releases/latest) [![CI](https://github.com/hauntedfail/Codex-Micro-Chroma/actions/workflows/ci.yml/badge.svg)](https://github.com/hauntedfail/Codex-Micro-Chroma/actions/workflows/ci.yml) [![macOS](https://img.shields.io/badge/macOS-14.2%2B-8583ed?style=flat-square)](#requirements) [![MIT licence](https://img.shields.io/badge/licence-MIT-a6d9bb?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/SIDECHANNEL1/Codex-Micro-Chroma?style=flat-square&color=f2a577)](https://github.com/SIDECHANNEL1/Codex-Micro-Chroma/releases/latest) [![CI](https://github.com/SIDECHANNEL1/Codex-Micro-Chroma/actions/workflows/ci.yml/badge.svg)](https://github.com/SIDECHANNEL1/Codex-Micro-Chroma/actions/workflows/ci.yml) [![macOS](https://img.shields.io/badge/macOS-14.2%2B-8583ed?style=flat-square)](#requirements) [![MIT licence](https://img.shields.io/badge/licence-MIT-a6d9bb?style=flat-square)](LICENSE)
 
 [Get started](#get-started) · [Effects](#lighting-effects) · [Compatibility](#compatibility) · [Technical guide](docs/guide.md)
 
@@ -15,7 +15,7 @@ Artwork sets the colour. Sound shapes the motion. Everything runs on your Mac.
 
 </div>
 
-Reading this from a release archive? [Open the illustrated README and full guide on GitHub](https://github.com/hauntedfail/Codex-Micro-Chroma#readme).
+Reading this from a release archive? [Open the illustrated README and full guide on GitHub](https://github.com/SIDECHANNEL1/Codex-Micro-Chroma#readme).
 
 ## From Now Playing to your desk
 
@@ -33,14 +33,14 @@ You need **macOS 14.2 or later**, **one connected Work Louder Codex Micro**, and
 
 ### 1. Download
 
-Get the universal macOS archive and its matching `.sha256` file from **[GitHub Releases](https://github.com/hauntedfail/Codex-Micro-Chroma/releases/latest)**. The latest published release is **v0.1.0**.
+Get the universal macOS archive and its matching `.sha256` file from **[GitHub Releases](https://github.com/SIDECHANNEL1/Codex-Micro-Chroma/releases/latest)**. The latest published release is **v0.1.0**.
 
 <details>
 <summary>Download and verify from the terminal</summary>
 
 ```bash
 VERSION=0.1.0
-BASE_URL="https://github.com/hauntedfail/Codex-Micro-Chroma/releases/download/v${VERSION}"
+BASE_URL="https://github.com/SIDECHANNEL1/Codex-Micro-Chroma/releases/download/v${VERSION}"
 ARCHIVE="codex-micro-chroma-v${VERSION}-macos-universal.tar.gz"
 
 curl -fLO "${BASE_URL}/${ARCHIVE}" &&
@@ -140,7 +140,7 @@ Now Playing access uses Apple's private **MediaRemote** framework. macOS updates
 With **Rust 1.88+** and **Xcode Command Line Tools** installed:
 
 ```bash
-git clone https://github.com/hauntedfail/Codex-Micro-Chroma.git
+git clone https://github.com/SIDECHANNEL1/Codex-Micro-Chroma.git
 cd Codex-Micro-Chroma
 cargo build --release --locked
 ./target/release/codex-micro-chroma --help
@@ -148,7 +148,7 @@ cargo build --release --locked
 
 Use `./target/release/codex-micro-chroma` in place of `./codex-micro-chroma` in the examples above.
 
-Have a Codex Micro? [Report a player test or a bug](https://github.com/hauntedfail/Codex-Micro-Chroma/issues), or share a short clip of your lighting setup. Include your macOS version, player/browser, Chroma version, and what you expected to see. Review diagnostic logs before sharing: they can contain media titles and source applications.
+Have a Codex Micro? [Report a player test or a bug](https://github.com/SIDECHANNEL1/Codex-Micro-Chroma/issues), or share a short clip of your lighting setup. Include your macOS version, player/browser, Chroma version, and what you expected to see. Review diagnostic logs before sharing: they can contain media titles and source applications.
 
 Code contributions are welcome. See the guide for [development checks](docs/guide.md#development), [per-track logs](docs/guide.md#per-track-effect-logs), and [release publishing](docs/guide.md#publishing-a-release).
 
